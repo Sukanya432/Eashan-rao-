@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Upload or build a PDF, or take a photo of any textbook or worksheet question to learn step-by-step and take an optional adaptive quiz.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
